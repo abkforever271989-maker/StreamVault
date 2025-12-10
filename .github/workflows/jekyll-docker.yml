@@ -1,5 +1,5 @@
-lemon8866/StreamVault:name
-name: Jekyll site CI
+
+name: Jekyll site CI lemon8866/StreamVault
 
 on:
   push:
